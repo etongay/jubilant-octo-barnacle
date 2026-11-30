@@ -10,6 +10,7 @@ export {
   PlusIcon as Plus,
   MinusIcon as Minus,
   CameraIcon as Camera,
+  MicrophoneIcon as Microphone,
   LinkIcon,
   FileTextIcon as FileText,
   ArrowLeftIcon as ArrowLeft,
