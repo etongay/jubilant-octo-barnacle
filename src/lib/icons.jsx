@@ -11,6 +11,7 @@ export {
   MinusIcon as Minus,
   CameraIcon as Camera,
   MicrophoneIcon as Microphone,
+  MicrophoneSlashIcon as MicrophoneSlash,
   LinkIcon,
   FileTextIcon as FileText,
   ArrowLeftIcon as ArrowLeft,
